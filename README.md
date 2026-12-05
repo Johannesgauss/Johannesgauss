@@ -53,7 +53,7 @@
 - **B.S. in Computer Science** at **UFBA**
 - **Undergraduate Research in Quantum Computing (UFBA):** Software prototyping and research advised by Prof. Eduardo Almeida
 - **TITAN** (Computer Engineering Junior Enterprise at UFBA): Backend member working on APIs and server-side systems
-- **GruPro** (UFBA Competitive Programming Group): Advanced B track; **13th place in Brazil** (3rd at UFBA) at **IEEEXtreme** (Team *KernelPanic*)
+- **GruPro** (UFBA Competitive Programming Group): Advanced B track
 - **Math &amp; Physics:** Two-time medalist in **OMEBA** (Bahia State Mathematics Olympiad); studied university-level physics independently before starting CS
 
 ## Toolbox
