@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Paulo Ravazzano, Computer Science student at UFBA" width="100%">
+<img src="assets/banner.svg" alt="Paulo Ravazzano, Computer Science student at UFBA" width="100%">
 
 <br><br>
 
@@ -9,15 +9,17 @@
 
 </div>
 
-## Zanux: an AMD64 operating system kernel
-
-A bare-metal **x86-64 OS kernel** built from scratch in **C and AMD64 Assembly**, tested and debugged in **QEMU + GDB**. Implements GDT/IDT setup, PIT timer interrupts, a PS/2 keyboard driver, physical and virtual memory management (PMM/VMM), Ring 3 user processes, system calls, and scheduler benchmarking (Round-Robin, FCFS, Priority, SJF).
-
-**[Explore zanux-kernel →](https://github.com/Johannesgauss/zanux-kernel)** · **[Scheduler benchmark variant (zanux-sosim) →](https://github.com/Johannesgauss/zanux-sosim)**
-
 ## Selected projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="https://github.com/Johannesgauss/zanux-kernel">Zanux — AMD64 OS Kernel</a></h3>
+<p><sub>C · AMD64 Assembly · QEMU · GDB</sub></p>
+<p>Bare-metal x86-64 operating system kernel built from scratch, tested and debugged in QEMU + GDB. Implements GDT/IDT setup, PIT timer interrupts, a PS/2 keyboard driver, physical and virtual memory management (PMM/VMM), Ring 3 user processes, system calls, and scheduler benchmarking (Round-Robin, FCFS, Priority, SJF).</p>
+<p><a href="https://github.com/Johannesgauss/zanux-kernel"><b>zanux-kernel →</b></a> &nbsp;·&nbsp; <a href="https://github.com/Johannesgauss/zanux-sosim"><b>zanux-sosim (scheduler benchmark) →</b></a></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Johannesgauss/sol-compiler">Sol Compiler</a></h3>
@@ -64,6 +66,8 @@ A bare-metal **x86-64 OS kernel** built from scratch in **C and AMD64 Assembly**
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/rust.png" alt="Rust" title="Rust" width="48">
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/linux.png" alt="Linux" title="Linux" width="48">
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/bash.png" alt="Bash" title="Bash" width="48">
+<img src="https://cdn.simpleicons.org/qemu/FF6600" alt="QEMU" title="QEMU" width="48">
+<img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png" alt="Docker" title="Docker" width="48">
 </p>
 <p><sub>Also used</sub></p>
 <p>
@@ -74,8 +78,7 @@ A bare-metal **x86-64 OS kernel** built from scratch in **C and AMD64 Assembly**
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/node_js.png" alt="Node.js" title="Node.js" width="28">
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/qt.png" alt="Qt" title="Qt" width="28">
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/lua.png" alt="Lua" title="Lua" width="28">
-<img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/docker.png" alt="Docker" title="Docker" width="28">
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postgresql.png" alt="PostgreSQL" title="PostgreSQL" width="28">
 </p>
-<p><sub>Low-level &amp; systems tooling: AMD64 Assembly · GDB · QEMU · Make · GCC · Neovim · Git · Gentoo Linux</sub></p>
+<p><sub>Low-level &amp; systems tooling: AMD64 Assembly · GDB · Make · GCC · Neovim · Git · Gentoo Linux</sub></p>
 </div>
