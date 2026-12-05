@@ -5,7 +5,7 @@
 <br><br>
 
 <a href="https://www.linkedin.com/in/paulo-ravazzano-240277389/"><img src="https://img.shields.io/badge/LinkedIn-Paulo%20Ravazzano-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:paul.ravazzano@gmail.com"><img src="https://img.shields.io/badge/Email-paul.ravazzano%40gmail.com-238636?style=for-the-badge" alt="Email"></a>
+<a href="mailto:paulo.ravazzano@gmail.com"><img src="https://img.shields.io/badge/Email-paulo.ravazzano%40gmail.com-238636?style=for-the-badge" alt="Email"></a>
 
 </div>
 
